@@ -1,44 +1,43 @@
 #Q4)
-# class Account:
+class Account:
 
-#     def __init__(self):
-#         self.__balance=45000
+    def __init__(self):
+        self.__balance=45000
 
-#     def deposit(self):
-#         amt=0
-#         amt=int(input("Enter Deposit Amount :"))
-#         self.__balance+=amt
+    def set_balance(self):
+        amt=int(input("Enter Deposit Amount :"))
+        self.__balance+=amt
 
-#     def withdraw(self):
-#         amt=int(input("Enter Amount to Withdraw :"))
-#         if(amt<self.__balance):
-#             self.__balance-=amt
-#             print(amt,"withdrawn Succesfully")
-#         else:
-#             print("Insufficient Balance")
+    def get_balance(self):
+        amt=int(input("Enter Amount to Withdraw :"))
+        if(amt<self.__balance):
+            self.__balance-=amt
+            print(amt,"withdrawn Succesfully")
+        else:
+            print("Insufficient Balance")
         
-#     def check_balance(self):
-#         print("Balance is",self.__balance)
+    def check_balance(self):
+        print("Balance is",self.__balance)
 
-# a1=Account()
-# a1.deposit()
-# a1.withdraw()
-# a1.check_balance()
+a1=Account()
+a1.set_balance()
+a1.get_balance()
+a1.check_balance()
 
 
 #Q5)
-class Animal:
-    def __init__(self):
-        pass
-    def sound(self):
-        print("sound")
+# class Animal:
+#     def __init__(self):
+#         pass
+#     def sound(self):
+#         print("sound")
 
-class Dog(Animal):
-    def sound(self):
-        print("Bark")
+# class Dog(Animal):
+#     def sound(self):
+#         print("Bark")
 
-a=Dog()
-a.sound()
+# a=Dog()
+# a.sound()
     
 
 
